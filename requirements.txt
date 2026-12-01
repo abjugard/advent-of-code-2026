@@ -1,0 +1,8 @@
+beautifulsoup4
+networkx
+Pillow
+pytesseract
+requests
+shapely
+sympy
+z3-solver
