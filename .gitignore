@@ -185,5 +185,6 @@ config.json
 last_response.html
 data/
 .submission-history/
-src/day[0-9][0-9].py
+src/*.py
+!src/day[0-9][0-9]-*.py
 misc/
