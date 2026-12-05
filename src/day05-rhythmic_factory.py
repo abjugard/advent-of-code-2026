@@ -4,37 +4,20 @@ today = day(2026, 5)
 
 
 def append(n):
-  def append_inner(i):
-    return i*10 + n
-  return append_inner
-
+  return lambda value: value*10 + n
 
 def divide(n):
-  def divide_inner(i):
-    return i // n
-  return divide_inner
-
+  return lambda value: value // n
 
 def times(n):
-  def times_inner(i):
-    return i * n
-  return times_inner
-
+  return lambda value: value * n
 
 def replace(l, r):
-  def replace_inner(i):
-    s = str(i)
-    if l in s:
-      return int(s.replace(l, r))
-    return i
-  return replace_inner
-
+  return lambda value: \
+    value if l not in (s := str(value)) else int(s.replace(l, r))
 
 def backspace(i):
-  if i < 10:
-    return 0
   return i // 10
-
 
 def octal(i):
   return int(oct(i)[2:])
